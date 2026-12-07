@@ -1,5 +1,7 @@
 # n8n-nodes-pushee
 
+[![CI](https://github.com/pusheedotio/n8n-nodes-pushee/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pusheedotio/n8n-nodes-pushee/actions/workflows/ci.yml)
+
 n8n community nodes for [Pushee](https://pushee.io), the push, SMS and email platform (a OneSignal replacement).
 
 - **Pushee**: send push notifications, SMS and emails, track events, update subscriber tags, list segments and read users.
