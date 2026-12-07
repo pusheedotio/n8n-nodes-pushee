@@ -1,0 +1,66 @@
+{
+	"name": "n8n-nodes-pushee",
+	"version": "0.1.1",
+	"description": "n8n nodes for Pushee, the push, SMS and email platform: send notifications, SMS and emails, track events, update tags and react to Pushee webhooks.",
+	"license": "MIT",
+	"author": {
+		"name": "Pixel & Process UG (haftungsbeschränkt)",
+		"email": "info@pixelandprocess.de"
+	},
+	"homepage": "https://pushee.io/docs/integrations-n8n",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/pusheedotio/n8n-nodes-pushee.git"
+	},
+	"bugs": {
+		"url": "https://github.com/pusheedotio/n8n-nodes-pushee/issues"
+	},
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"pushee",
+		"push notifications",
+		"onesignal alternative"
+	],
+	"engines": {
+		"node": ">=20.15"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"typecheck": "tsc --noEmit -p tsconfig.test.json",
+		"test": "vitest run",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist",
+		"!dist/**/*.tsbuildinfo"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/PusheeApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Pushee/Pushee.node.js",
+			"dist/nodes/PusheeTrigger/PusheeTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.4.4",
+		"@types/node": "^22.10.0",
+		"eslint": "9.32.0",
+		"n8n-workflow": "*",
+		"prettier": "3.6.2",
+		"typescript": "5.9.2",
+		"vitest": "^4.1.12"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
