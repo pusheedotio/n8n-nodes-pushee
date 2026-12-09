@@ -27,7 +27,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node: [20, 22, 24]
+        # n8n's own dependencies (isolated-vm) no longer build on Node 20.
+        node: [22, 24]
     steps:
       - uses: actions/checkout@v5
         with:
